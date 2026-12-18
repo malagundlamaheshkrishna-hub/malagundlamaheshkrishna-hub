@@ -1,226 +1,241 @@
-# 👋 Hey, I'm Mahesh Krishna
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=50E3A4&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+RAG+%7C+LLM+Applications;Building+Intelligent+Real-World+Solutions;Turning+Ideas+Into+Impactful+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=50E3A4\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+RAG+%7C+LLM+Applications;Building+Intelligent+Real-World+Solutions;Turning+Ideas+Into+Impactful+Products)" alt="Typing SVG" /> \</p>
+<h1 align="center">Hey, I'm Malagundla Mahesh Krishna 👋</h1>
 
-\<p align="center">   \<a href="mailto\:malagundlamaheshkrishna\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-50E3A4?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/Email-Contact%20Me-50E3A4?style=for-the-badge\&logo=gmail\&logoColor=black)" />   \</a>   \<a href="[https://github.com/malagundlamaheshkrishna-hub](https://github.com/malagundlamaheshkrishna-hub)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<h3 align="center">⚡ AI / ML Engineer | Generative AI Developer | Full-Stack Builder</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=61F5C5&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+RAG+%7C+AI+Agents;Turning+Ideas+Into+Real-World+Solutions" />
+</p>
+
+<p align="center">
+  <a href="mailto:malagundlamaheshkrishna@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/malagundlamaheshkrishna-hub">
+    <img src="https://img.shields.io/badge/GITHUB-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🧑‍🚀 A Little About Me
+<h2 align="center">🌌 ABOUT ME</h2>
 
-I'm **Mahesh Krishna**, a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-Engineer-00D9A6?style=flat-square" />
+  <img src="https://img.shields.io/badge/CGPA-9.16%2F10-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Internships-03-38BDF8?style=flat-square" />
+</p>
 
-I enjoy building intelligent applications, experimenting with emerging AI technologies, and transforming ideas into practical solutions.
+I'm **Mahesh Krishna**, a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at SVCE, Tirupati.
 
-- 🎓 B.Tech CSE (AI & ML) — SVCE, Tirupati.
-- 🏆 CGPA: **9.16 / 10** | Class Rank #1 | Department Rank #1.
+I love exploring emerging technologies and building intelligent applications that solve real-world problems.
+
+- 🎓 B.Tech CSE (AI & ML) — SVCE.
+- 🏆 CGPA: **9.08/10 | Class Rank #1 | Department Rank #1**.
 - 💼 Completed **3 AI/ML internships**.
-- 🤖 Passionate about Artificial Intelligence, Generative AI and Machine Learning.
-- 🔭 Building end-to-end AI applications and intelligent systems.
-- 🌱 Exploring Agentic AI, advanced RAG and scalable AI architectures.
-- 💡 Interested in solving real-world problems through technology.
-- 🤝 Open to collaborating on innovative AI/ML projects.
+- 🤖 Interested in AI, Machine Learning and Generative AI.
+- 🔭 Building end-to-end AI-powered applications.
+- 🌱 Exploring Agentic AI, advanced RAG and LLM architectures.
+- 🤝 Open to collaborations and exciting opportunities.
 
 ---
 
-## ⚡ My Technical Universe
+<h2 align="center">⚡ MY TECHNOLOGY STACK</h2>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<h3>💻 Programming Languages</h3>
 
-### 🧠 Artificial Intelligence
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Generative AI
-- Retrieval-Augmented Generation
-- LLM Integration
-- Prompt Engineering
-- AI Agents
+<h3>🤖 AI / Machine Learning</h3>
 
-\</td> \<td width="50%" valign="top">
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-00A67D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Generative_AI-EC4899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-9333EA?style=for-the-badge" />
+</p>
 
-### ⚙️ Engineering & Development
+<h3>🧠 AI Frameworks & Libraries</h3>
 
-- Python
-- SQL
-- Java (Basics)
-- FastAPI
-- REST API Development
-- React.js
-- Tailwind CSS
-- Full-Stack Development
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+<h3>🌐 Web & Backend Development</h3>
 
-### 🔍 Data & Intelligence
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-4F46E5?style=for-the-badge" />
+</p>
 
-- Scikit-learn
-- XGBoost
-- Random Forest
-- PyTorch
-- CNN Architectures
-- Pandas & NumPy
-- SHAP Explainability
-- Model Evaluation
+<h3>🗄️ Databases & AI Infrastructure</h3>
 
-\</td> \<td width="50%" valign="top">
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-00A67D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=for-the-badge" />
+</p>
 
-### 🗄️ Databases & AI Infrastructure
+<h3>🛠️ Tools & Cloud</h3>
 
-- PostgreSQL
-- MySQL
-- MongoDB
-- SQLite
-- FAISS
-- ChromaDB
-- LangChain
-- Embeddings & Semantic Search
-
-\</td> \</tr> \</table>
-
-### 🧰 Tools & Platforms
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,react,fastapi,django,postgres,mysql,mongodb,git,github,docker,aws,linux,vscode](https://skillicons.dev/icons?i=python,java,cpp,js,react,fastapi,django,postgres,mysql,mongodb,git,github,docker,aws,linux,vscode)" />
-\</p>
-
----
-
-## 🚀 Things I've Built
-
-I believe the best way to learn technology is to build something meaningful with it.
-
-### 🌊 01. FloodGuard AI
-
-**Intelligent Flood Prediction & Early Warning System**
-
-An end-to-end machine learning application designed to estimate flood risk using environmental parameters.
-
-- Developed flood prediction models using Random Forest and XGBoost.
-- Integrated live weather data through weather APIs.
-- Built FastAPI backend services and PostgreSQL prediction history.
-- Implemented SHAP-based explainability.
-- Created an interactive React dashboard with geographical risk visualization and risk-based alerts.
-
-`Python` `Machine Learning` `XGBoost` `SHAP` `FastAPI` `React.js` `PostgreSQL`
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
 ---
 
-### 📚 02. PolicyNavAI
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<h3>🌊 01. FloodGuard AI</h3>
+
+**ML-Based Flood Prediction & Early Warning System**
+
+An end-to-end AI-powered platform designed to estimate flood risk using environmental parameters.
+
+- Developed Random Forest and XGBoost prediction models.
+- Integrated live weather APIs.
+- Built FastAPI backend and PostgreSQL prediction history.
+- Implemented SHAP-based model explainability.
+- Developed an interactive React dashboard with geographical risk visualization and alerts.
+
+`Python` `XGBoost` `Random Forest` `SHAP` `FastAPI` `React` `PostgreSQL`
+
+---
+
+<h3>📚 02. PolicyNavAI</h3>
 
 **AI-Powered Public Policy Navigator**
 
-An intelligent document analysis platform that simplifies government policies through AI-powered summarization and conversational question answering.
+An intelligent platform that simplifies government policy documents using Generative AI and Retrieval-Augmented Generation.
 
-- Developed a Retrieval-Augmented Generation (RAG) pipeline.
-- Implemented PDF/DOCX text extraction and intelligent chunking.
-- Integrated embeddings and FAISS for semantic search.
-- Enabled context-aware question answering with source citations.
+- Developed document ingestion and intelligent text chunking.
+- Implemented embeddings and FAISS vector indexing.
+- Built conversational question answering with source citations.
 - Added automated policy comparison and readability analysis.
+- Integrated React/TypeScript frontend with FastAPI backend.
 
-`Python` `LangChain` `OpenAI API` `RAG` `FAISS` `FastAPI` `React.js` `TypeScript`
+`Python` `LangChain` `OpenAI API` `RAG` `FAISS` `FastAPI` `React` `SQLite`
 
 ---
 
-### 🔬 03. Skin Lesion Assessment Research
+<h3>🔬 03. Skin Lesion Assessment Research</h3>
 
 **Explainable AI for Skin Lesion Assessment**
 
-A research-oriented AI system focused on improving skin lesion classification through explainability, confidence assessment and model evaluation.
+A research-oriented AI system focused on skin lesion classification and model reliability.
 
-- Exploring CNN-based image classification architectures.
-- Working on confidence calibration and uncertainty assessment.
-- Focusing on explainable AI techniques.
-- Investigating cross-dataset generalization.
+- Benchmarking CNN architectures.
+- Confidence calibration and uncertainty assessment.
+- Explainable AI techniques.
+- Cross-dataset generalization evaluation.
 
-`Python` `PyTorch` `Deep Learning` `CNN` `Explainable AI`
+`Python` `PyTorch` `CNN` `Deep Learning` `Explainable AI`
 
 ---
 
-## 💼 Professional Experience
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
 
-### 🔬 AI & ML Research Intern
+| Organization | Role | Duration |
+|---|---|---|
+| VIT-AP University | AI & ML Research Intern | Jun 2026 – Jul 2026 |
+| Infosys Springboard | Artificial Intelligence Intern | Feb 2026 – Apr 2026 |
+| APSCHE / TheSmartBridge | AI & ML Intern | Oct 2025 – Mar 2026 |
 
-**VIT-AP University | Jun 2026 – Jul 2026**
+### 🏅 Research Highlights — VIT-AP
 
-- Benchmarked 8 CNN architectures across two image datasets containing approximately 35,000 images.
+- Benchmarked **8 CNN architectures** across approximately 35,000 images.
 - Improved minority-class recall by **13.1 percentage points**.
 - Reduced calibration error by **68.4%**.
 - Achieved **95.26% AUC** on unseen data.
 
-### 🤖 Artificial Intelligence Intern
-
-**Infosys Springboard | Feb 2026 – Apr 2026**
-
-- Developed REST APIs for document ingestion, chunking and embedding generation.
-- Implemented vector indexing using FAISS and ChromaDB.
-- Worked on multi-turn conversational RAG systems.
-- Developed persistent chat history and administrative analytics.
-
-### 🌱 AI & ML Intern
-
-**APSCHE / TheSmartBridge | Oct 2025 – Mar 2026**
-
-- Completed a 240-hour AI & ML internship.
-- Developed an end-to-end machine learning pipeline.
-- Built a Random Forest-based flood prediction classifier.
-- Deployed the trained model through REST APIs.
-
 ---
 
-## 🏆 Achievements & Recognition
+<h2 align="center">🏆 ACHIEVEMENTS & CERTIFICATIONS</h2>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/CGPA-9.16%2F10-50E3A4?style=for-the-badge](https://img.shields.io/badge/CGPA-9.16%2F10-50E3A4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Class%20Rank-01-50E3A4?style=for-the-badge](https://img.shields.io/badge/Class%20Rank-01-50E3A4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Internships-03-50E3A4?style=for-the-badge](https://img.shields.io/badge/Internships-03-50E3A4?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/99.69-Percentile-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Class_Rank-01-00D9A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%2FML_Internships-03-38BDF8?style=for-the-badge" />
+</p>
 
 - 🥇 Class Rank #1 and Department Rank #1.
-- 📊 **99.69 Percentile** — Naukri Campus Young Turks 2025.
+- 📊 99.69 Percentile — Naukri Campus Young Turks 2025.
 - ☁️ Selected for AWS AI & ML Scholars Program 2026.
-- 🏅 OCI Certified AI Associate.
-- 📜 Completed AWS AI Practitioner Challenge.
-- 🎓 NPTEL — The Joy of Computing Using Python (IIT Madras).
+- 🏅 Oracle Cloud Infrastructure Certified AI Associate.
+- 📜 AWS AI Practitioner Challenge.
+- 🎓 NPTEL — The Joy of Computing Using Python.
 - 👨‍🏫 Class Representative for 4 years, representing 70+ students.
-- 🚀 Technical Council Member, Student Activity Center, SVCE.
+- 🚀 Technical Council Member — SVCE Student Activity Center.
 
 ---
 
-## 📊 My GitHub Activity
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=malagundlamaheshkrishna-hub&show_icons=true&theme=tokyonight&hide_border=true&title_color=50E3A4&icon_color=50E3A4](https://github-readme-stats.vercel.app/api?username=malagundlamaheshkrishna-hub\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=50E3A4\&icon_color=50E3A4)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=malagundlamaheshkrishna-hub&layout=compact&theme=tokyonight&hide_border=true&title_color=50E3A4](https://github-readme-stats.vercel.app/api/top-langs/?username=malagundlamaheshkrishna-hub\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=50E3A4)" /> \</p>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=malagundlamaheshkrishna-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=61F5C5&icon_color=B9A5FF&text_color=E6EDF3" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malagundlamaheshkrishna-hub&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=61F5C5&text_color=E6EDF3" />
+</p>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=malagundlamaheshkrishna-hub&theme=tokyonight&hide_border=true&ring=50E3A4&fire=50E3A4&currStreakLabel=50E3A4](https://github-readme-streak-stats.herokuapp.com/?user=malagundlamaheshkrishna-hub\&theme=tokyonight\&hide_border=true\&ring=50E3A4\&fire=50E3A4\&currStreakLabel=50E3A4)" /> \</p>
+<p align="center">
+  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=malagundlamaheshkrishna-hub&theme=tokyonight&hide_border=true&background=0D1117&ring=61F5C5&fire=B9A5FF&currStreakLabel=61F5C5" />
+</p>
 
 ---
 
-## 🎯 Beyond the Code
+<h2 align="center">🌱 BEYOND THE CODE</h2>
 
-- 🔎 Researching emerging technologies.
-- 📖 Going through magazines and exploring new ideas.
+- 🔍 Researching emerging technologies.
+- 📖 Exploring ideas through magazines.
 - 🧩 Enjoying technical challenges and problem-solving.
-- 💭 Learning something new every day.
-- 🚀 Turning curiosity into working applications.
+- 💡 Learning something new every day.
+- 🚀 Turning curiosity into innovation.
 
 ---
 
-## 🤝 Let's Connect & Build Something Great
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
-I'm always interested in connecting with developers, AI enthusiasts, researchers and people who love building innovative technology.
+<p align="center">
+  <a href="mailto:malagundlamaheshkrishna@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/malagundlamaheshkrishna-hub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/malagundlamaheshkrishna">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="mailto\:malagundlamaheshkrishna\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/malagundlamaheshkrishna-hub](https://github.com/malagundlamaheshkrishna-hub)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00D9A6,100:38BDF8&height=120&section=footer" />
+</p>
 
-\<p align="center">
-&#x20; \<strong>⚡ Learn Deeply. Build Boldly. Create Impact.\</strong>
-\</p>
+<h3 align="center">⚡ Learn Deeply. Build Boldly. Create Impact.</h3>
 
-\<p align="center">
-&#x20; \<i>Thanks for visiting my corner of GitHub! 🌱\</i>
-\</p>
+<p align="center">
+  <i>Thanks for visiting my GitHub profile! 💚</i>
+</p>
