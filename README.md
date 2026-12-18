@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/Internships-03-38BDF8?style=flat-square" />
 </p>
 
-I'm **Mahesh Krishna**, a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at SVCE, Tirupati.
+I'm **Malagundla Mahesh Krishna**, a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at SVCE, Tirupati.
 
 I love exploring emerging technologies and building intelligent applications that solve real-world problems.
 
